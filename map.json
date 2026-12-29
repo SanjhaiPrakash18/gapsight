@@ -1,0 +1,86 @@
+{
+  "version": "2026-12-29",
+  "searchList": [
+    64
+  ],
+  "searchQuery": [
+    0,
+    0
+  ],
+  "placeRecord": [
+    6
+  ],
+  "name": [
+    11
+  ],
+  "categories": [
+    13
+  ],
+  "rating": [
+    4,
+    7
+  ],
+  "reviews": [
+    4,
+    8
+  ],
+  "photos": [
+    37,
+    1
+  ],
+  "website": [
+    7,
+    0
+  ],
+  "phone": [
+    178,
+    0,
+    0
+  ],
+  "address": [
+    39
+  ],
+  "addressParts": [
+    2
+  ],
+  "hours": [
+    203,
+    0
+  ],
+  "attributes": [
+    100,
+    1
+  ],
+  "identity": [
+    196,
+    1
+  ],
+  "actions": [
+    75
+  ],
+  "description": [
+    154,
+    0,
+    0
+  ],
+  "placeId": [
+    78
+  ],
+  "cid": [
+    10
+  ],
+  "lat": [
+    9,
+    2
+  ],
+  "lng": [
+    9,
+    3
+  ],
+  "area": [
+    14
+  ],
+  "timezone": [
+    30
+  ]
+}
